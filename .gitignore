@@ -25,3 +25,8 @@ dist-ssr
 
 # Test coverage reports
 coverage/
+
+# Environment variables and Maven build outputs
+.env
+*.pem
+backend/**/target/
